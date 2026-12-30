@@ -1,0 +1,9 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.softwareenes.vybe",
+        "sha256_cert_fingerprints": ["9F:8D:31:8C:08:3A:2B:41:1A:DA:58:FC:96:25:F1:4C:21:8D:87:EA:77:0E:EC:09:91:AC:E1:2E:23:C7:FB:7E"]
+      }
+    }]
+    
