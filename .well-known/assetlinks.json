@@ -3,7 +3,6 @@
       "target": {
         "namespace": "android_app",
         "package_name": "io.github.softwareenes.vybe",
-        "sha256_cert_fingerprints": ["9F:8D:31:8C:08:3A:2B:41:1A:DA:58:FC:96:25:F1:4C:21:8D:87:EA:77:0E:EC:09:91:AC:E1:2E:23:C7:FB:7E"]
+        "sha256_cert_fingerprints": ["49:32:19:22:8A:37:A9:9C:E0:80:25:8A:3E:49:C7:57:80:C3:64:5F:8A:7F:BC:43:18:5B:3E:B7:E7:CD:0B:DF"]
       }
     }]
-    
